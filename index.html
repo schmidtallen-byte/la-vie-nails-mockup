@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Vie Nails | Nail Salon in Lake Oswego, OR (Concept)</title>
+<meta name="description" content="Concept homepage mockup for La Vie Nails, a nail salon at 17740 Pilkington Road in Lake Oswego, Oregon, offering manicures, pedicures, nail extensions, waxing, and facials.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --plum:#5b1f78; --plum-dark:#43155a; --violet:#7a3a9a; --lilac:#efe6f4; --lilac-2:#f7f2fa;
+    --gold:#c9a24d; --gray:#d9d9d9; --paper:#fbfafb; --ink:#2c2431; --muted:#6b6270; --line:rgba(91,31,120,.14);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Montserrat',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.7;font-size:15px}
+  h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.12;font-weight:600}
+  a{color:inherit}
+  svg{max-width:100%;display:block}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+  .concept{background:#fff4cc;color:#5a4300;font-size:.8rem;font-weight:700;text-align:center;padding:7px 16px}
+  .topbar{background:var(--plum);color:#f0e4f6;font-size:.8rem;letter-spacing:.04em}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:10px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar a{text-decoration:none;font-weight:600;color:#fff}
+  header.site{position:sticky;top:0;z-index:20;background:rgba(251,250,251,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:20px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand .mark{width:58px;height:40px;border-radius:999px;background:var(--plum);border:2px solid #3fbf6a;display:grid;place-items:center;flex:none;color:#fff;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.05rem}
+  .brand strong{display:block;font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--plum);line-height:1}
+  .brand small{display:block;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-top:3px}
+  .nav-links{display:flex;gap:26px;font-weight:600;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase}
+  .nav-links a{text-decoration:none;color:var(--ink)}
+  .nav-links a:hover{color:var(--plum)}
+  .btn{white-space:nowrap;display:inline-block;padding:13px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:.84rem;letter-spacing:.06em;text-transform:uppercase;border:none;cursor:pointer;font-family:inherit}
+  .btn-plum{background:var(--plum);color:#fff}
+  .btn-plum:hover{background:var(--plum-dark)}
+  .btn-outline{border:1.5px solid var(--plum);color:var(--plum)}
+  .btn-light{border:1.5px solid rgba(255,255,255,.8);color:#fff}
+  @media (max-width:860px){.nav-links{display:none}}
+
+  .hero{background:linear-gradient(160deg,#e3e3e3 0%,#d6d6d6 55%,#e9e2ee 100%);position:relative;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:84px 0 80px}
+  .eyebrow{display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--plum);margin-bottom:18px}
+  .hero h1{font-size:clamp(2.6rem,5.4vw,4.2rem);color:var(--plum);margin-bottom:18px}
+  .hero p.lede{font-size:1.05rem;color:#4a4150;max-width:50ch;margin-bottom:30px}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-art{display:grid;place-items:center}
+  .hero-art svg{filter:drop-shadow(0 24px 40px rgba(91,31,120,.18))}
+  @media (max-width:860px){.hero-grid{grid-template-columns:1fr;padding:56px 0}.hero-art{max-width:420px;margin:0 auto}}
+
+  .badges{background:#fff;border-bottom:1px solid var(--line)}
+  .badges-grid{display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+  .badges-grid div{padding:24px 12px}
+  .badges-grid div+div{border-left:1px solid var(--line)}
+  .badges .big{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:700;color:var(--plum)}
+  .badges .lbl{font-size:.8rem;color:var(--muted);margin-top:2px}
+  @media (max-width:700px){.badges-grid{grid-template-columns:repeat(2,1fr)}.badges-grid div:nth-child(3){border-left:none}.badges-grid div:nth-child(n+3){border-top:1px solid var(--line)}}
+
+  section{padding:84px 0}
+  .sec-head{max-width:680px;margin:0 auto 44px;text-align:center}
+  .kicker{font-size:.74rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--violet);margin-bottom:10px}
+  .sec-head h2{font-size:clamp(2rem,3.6vw,2.9rem);color:var(--plum);margin-bottom:12px}
+  .sec-head p{color:var(--muted)}
+  .menu{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+  .menu-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px 30px 22px}
+  .menu-card h3{font-size:1.7rem;color:var(--plum);margin-bottom:4px}
+  .menu-card .sub{font-size:.82rem;color:var(--muted);margin-bottom:14px}
+  .menu-card ul{list-style:none}
+  .menu-card li{display:flex;align-items:baseline;gap:8px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:.93rem}
+  .menu-card li:last-child{border-bottom:none}
+  .menu-card li .dots{flex:1;border-bottom:1px dotted #b9a9c4;transform:translateY(-4px)}
+  .menu-card li .price{font-weight:700;color:var(--plum);white-space:nowrap}
+  .menu-note{text-align:center;margin-top:26px;color:var(--muted);font-size:.88rem}
+  @media (max-width:820px){.menu{grid-template-columns:1fr}}
+
+  .about{background:var(--lilac-2)}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+  .about h2{font-size:clamp(2rem,3.6vw,2.8rem);color:var(--plum);margin-bottom:16px}
+  .about p{color:#4a4150;margin-bottom:14px}
+  .pillars{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .pillar{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+  .pillar .ico{font-size:1.5rem;margin-bottom:8px}
+  .pillar h3{font-size:1.3rem;color:var(--plum);margin-bottom:4px}
+  .pillar p{font-size:.86rem;color:var(--muted);margin:0}
+  @media (max-width:860px){.about-grid{grid-template-columns:1fr}}
+  @media (max-width:480px){.pillars{grid-template-columns:1fr}}
+
+  .gift{background:var(--plum);color:#fff}
+  .gift-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+  .gift h2{font-size:clamp(2rem,3.6vw,2.8rem);margin-bottom:12px}
+  .gift p{color:#ecdff3;max-width:56ch}
+  .gift .kicker{color:#e3c77e}
+  .gift-card{border:1.5px solid rgba(227,199,126,.7);border-radius:18px;padding:30px;text-align:center;background:rgba(255,255,255,.05)}
+  .gift-card .gc-title{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:2.2rem;color:#e3c77e}
+  .gift-card .gc-sub{letter-spacing:.2em;text-transform:uppercase;font-size:.72rem;margin-top:6px}
+  @media (max-width:820px){.gift-grid{grid-template-columns:1fr}}
+
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .visit h2{font-size:clamp(2rem,3.6vw,2.8rem);color:var(--plum);margin-bottom:12px}
+  .visit .intro{color:var(--muted);margin-bottom:8px}
+  .info{list-style:none}
+  .info li{padding:13px 0;border-bottom:1px solid var(--line)}
+  .info small{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .info a,.info span.v{font-size:1.05rem;font-weight:600;text-decoration:none}
+  .hours{background:var(--lilac);border-radius:16px;padding:30px}
+  .hours h3{font-size:1.7rem;color:var(--plum);margin-bottom:12px}
+  .hours table{width:100%;border-collapse:collapse}
+  .hours td{padding:10px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+  .hours td:last-child{text-align:right;font-weight:600}
+  .hours .btn{margin-top:20px;width:100%;text-align:center}
+  @media (max-width:820px){.visit-grid{grid-template-columns:1fr}}
+
+  .contact{background:var(--lilac-2);border-top:1px solid var(--line)}
+  .form-box{max-width:680px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:18px;padding:34px}
+  .form-box h3{font-size:1.9rem;color:var(--plum);text-align:center;margin-bottom:6px}
+  .demo-note{font-size:.82rem;color:#7a5a00;background:#fff3cc;border-radius:8px;padding:8px 12px;margin:10px 0 8px;font-weight:600;text-align:center}
+  .form-box label{display:block;font-size:.76rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:14px 0 5px}
+  .form-box input,.form-box select,.form-box textarea{width:100%;padding:11px 12px;border:1px solid #d8cde0;border-radius:8px;font:inherit;font-size:.95rem;background:#fdfcfe}
+  .form-box textarea{min-height:90px;resize:vertical}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .form-box .btn{width:100%;margin-top:20px}
+  .form-msg{display:none;margin-top:12px;font-size:.9rem;color:var(--plum);font-weight:600;text-align:center}
+  @media (max-width:600px){.row2{grid-template-columns:1fr}}
+  footer{background:#2a1f30;color:#cbbfd2;font-size:.85rem;padding:28px 0}
+  footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  footer a{color:#f0e4f6}
+</style>
+</head>
+<body>
+<div class="concept">Concept homepage mockup prepared by Forsyth Web Design. This is a demo, not the official La Vie Nails website.</div>
+<div class="topbar"><div class="wrap"><span>17740 Pilkington Road, Lake Oswego, OR 97035</span><span>Walk-ins welcome · <a href="tel:+15036752518">(503) 675-2518</a></span></div></div>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">La Vie</span><span><strong>La Vie Nails</strong><small>Lake Oswego, Oregon</small></span></a>
+    <nav class="nav-links"><a href="#services">Services</a><a href="#about">About</a><a href="#gifts">Gift Cards</a><a href="#visit">Visit</a><a href="#contact">Contact</a></nav>
+    <a class="btn btn-plum" href="tel:+15036752518">Call (503) 675-2518</a>
+  </div>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Welcome to La Vie Nails</span>
+      <h1>A comfortable nail spa experience in Lake Oswego.</h1>
+      <p class="lede">Manicures, spa pedicures, nail extensions, waxing, and facials in a friendly, relaxing atmosphere. Walk-ins welcome, and gift certificates available.</p>
+      <div class="cta-row">
+        <a class="btn btn-plum" href="tel:+15036752518">Call to book</a>
+        <a class="btn btn-outline" href="#services">View services &amp; prices</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="210" cy="210" r="190" fill="#fff" opacity=".7"/>
+        <circle cx="210" cy="210" r="160" fill="#efe6f4"/>
+        <g transform="translate(120 95)">
+          <rect x="40" y="70" width="100" height="150" rx="14" fill="#5b1f78"/>
+          <rect x="52" y="84" width="76" height="122" rx="8" fill="#8e4fb0"/>
+          <rect x="66" y="30" width="48" height="46" rx="6" fill="#3a134d"/>
+          <rect x="74" y="8" width="32" height="26" rx="5" fill="#2a0d38"/>
+          <rect x="60" y="96" width="18" height="70" rx="9" fill="#fff" opacity=".25"/>
+        </g>
+        <g transform="translate(235 150)">
+          <rect x="0" y="60" width="80" height="120" rx="12" fill="#c9a24d"/>
+          <rect x="10" y="72" width="60" height="96" rx="7" fill="#e3c77e"/>
+          <rect x="22" y="26" width="36" height="38" rx="5" fill="#8a6a2a"/>
+          <rect x="28" y="6" width="24" height="22" rx="4" fill="#6d5320"/>
+        </g>
+        <g fill="#fff" opacity=".9"><circle cx="90" cy="120" r="5"/><circle cx="330" cy="110" r="4"/><circle cx="320" cy="320" r="6"/><circle cx="100" cy="310" r="4"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="badges">
+  <div class="wrap badges-grid">
+    <div><div class="big">2011</div><div class="lbl">Established in Lake Oswego</div></div>
+    <div><div class="big">Walk-ins</div><div class="lbl">Welcome</div></div>
+    <div><div class="big">Gift Cards</div><div class="lbl">Gift certificates available</div></div>
+    <div><div class="big">7 Days</div><div class="lbl">Open every day</div></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Our services</div>
+      <h2>Services &amp; prices</h2>
+      <p>A selection from our menu of natural nail care, extensions, waxing, and facials.</p>
+    </div>
+    <div class="menu">
+      <div class="menu-card">
+        <h3>Manicures</h3>
+        <div class="sub">Shellac colors, dipping powder, LED gel lights, and vented manicure tables.</div>
+        <ul>
+          <li><span>Basic Manicure</span><span class="dots"></span><span class="price">$25</span></li>
+          <li><span>Deluxe Manicure</span><span class="dots"></span><span class="price">$35</span></li>
+          <li><span>Gel/Shellac Manicure</span><span class="dots"></span><span class="price">$40</span></li>
+          <li><span>Signature Nails System (SNS)</span><span class="dots"></span><span class="price">$50</span></li>
+        </ul>
+      </div>
+      <div class="menu-card">
+        <h3>Pedicures</h3>
+        <div class="sub">Massage pedicure chairs with a pipeless-jet system.</div>
+        <ul>
+          <li><span>Spa Pedicure · approx. 30 min</span><span class="dots"></span><span class="price">$35</span></li>
+          <li><span>Deluxe Pedicure · approx. 45 min</span><span class="dots"></span><span class="price">$45</span></li>
+          <li><span>Natural Pedicure · approx. 55 min</span><span class="dots"></span><span class="price">$55</span></li>
+          <li><span>Ultimate Pedicure · approx. 1 hr</span><span class="dots"></span><span class="price">$65</span></li>
+        </ul>
+      </div>
+      <div class="menu-card">
+        <h3>Nail Extensions</h3>
+        <div class="sub">Solar sets and fills, pink and white, and ombre.</div>
+        <ul>
+          <li><span>Solar set (regular polish)</span><span class="dots"></span><span class="price">$40</span></li>
+          <li><span>Solar set (gel polish)</span><span class="dots"></span><span class="price">$55</span></li>
+          <li><span>Pink and White</span><span class="dots"></span><span class="price">$60</span></li>
+          <li><span>Ombre Full Set</span><span class="dots"></span><span class="price">$70</span></li>
+        </ul>
+      </div>
+      <div class="menu-card">
+        <h3>Waxing &amp; Facials</h3>
+        <div class="sub">Plus kids' services and add-ons like nail art and French tips.</div>
+        <ul>
+          <li><span>Eyebrow waxing</span><span class="dots"></span><span class="price">$15</span></li>
+          <li><span>Express facial · 20 min</span><span class="dots"></span><span class="price">$35</span></li>
+          <li><span>Refreshing Treatment · 30 min</span><span class="dots"></span><span class="price">$45</span></li>
+          <li><span>Perfect Relaxing Facial · 60 min</span><span class="dots"></span><span class="price">$65</span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="menu-note">Prices shown are from the salon's online menu. Please call to confirm services and pricing.</p>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="kicker">Why La Vie Nails?</div>
+      <h2>A friendly, relaxing place for nail care</h2>
+      <p>La Vie Nails was established in Lake Oswego in 2011. From a warm welcome at the door to a cold beverage, we uphold family values and a friendly environment for a comfortable nail spa experience.</p>
+      <p>We strictly follow the sanitation procedures of the Oregon Health Licensing Agency and use top quality products to help ensure the safety and satisfaction of our clients. Your safety and satisfaction will always be our highest priorities.</p>
+    </div>
+    <div class="pillars">
+      <div class="pillar"><div class="ico">🧼</div><h3>Sanitation First</h3><p>Oregon Health Licensing Agency sanitation procedures.</p></div>
+      <div class="pillar"><div class="ico">💅</div><h3>Quality Products</h3><p>Shellac, dipping powder, and Voesh New York spa products.</p></div>
+      <div class="pillar"><div class="ico">🪑</div><h3>Massage Chairs</h3><p>Pipeless-jet pedicure chairs designed to avoid stagnant water.</p></div>
+      <div class="pillar"><div class="ico">🚶</div><h3>Walk-ins Welcome</h3><p>Stop by, or call ahead at (503) 675-2518.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="gift" id="gifts">
+  <div class="wrap gift-grid">
+    <div>
+      <div class="kicker">Gift certificates</div>
+      <h2>Give the gift of a little relaxation</h2>
+      <p>Gift certificates are available at La Vie Nails, a thoughtful present for birthdays, holidays, or just because. Call or stop by to pick one up.</p>
+    </div>
+    <div class="gift-card" aria-hidden="true">
+      <div class="gc-title">Gift Certificate</div>
+      <div class="gc-sub">La Vie Nails · Lake Oswego</div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap visit-grid">
+    <div>
+      <div class="kicker">Visit us</div>
+      <h2>Find us on Pilkington Road</h2>
+      <p class="intro">We look forward to welcoming you into our salon.</p>
+      <ul class="info">
+        <li><small>Address</small><span class="v">17740 Pilkington Rd, Lake Oswego, OR 97035</span></li>
+        <li><small>Phone</small><a href="tel:+15036752518">(503) 675-2518</a></li>
+        <li><small>Email</small><a href="mailto:lavienailsllc@gmail.com">lavienailsllc@gmail.com</a></li>
+      </ul>
+    </div>
+    <div class="hours">
+      <h3>Our hours</h3>
+      <table>
+        <tr><td>Monday – Friday</td><td>10:00 AM – 7:00 PM</td></tr>
+        <tr><td>Saturday</td><td>9:30 AM – 6:30 PM</td></tr>
+        <tr><td>Sunday</td><td>11:00 AM – 5:00 PM</td></tr>
+      </table>
+      <a class="btn btn-plum" href="tel:+15036752518">Call (503) 675-2518</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <form class="form-box" id="appt" novalidate>
+      <h3>Request an appointment</h3>
+      <div class="demo-note">Demo form for this concept mockup. Nothing you enter is sent or stored. Please call the salon to book.</div>
+      <div class="row2">
+        <div><label for="n">Name</label><input id="n" name="name" type="text" autocomplete="off"></div>
+        <div><label for="p">Phone</label><input id="p" name="phone" type="tel" autocomplete="off"></div>
+      </div>
+      <label for="s">Service</label>
+      <select id="s" name="service"><option>Manicure</option><option>Pedicure</option><option>Nail extensions</option><option>Waxing</option><option>Facial</option></select>
+      <label for="m">Preferred day and time</label>
+      <textarea id="m" name="message"></textarea>
+      <button class="btn btn-plum" type="submit">Send request</button>
+      <div class="form-msg" id="msg" role="status">Thanks! This is a demo form, so your request was not sent. Please call (503) 675-2518 to book.</div>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 La Vie Nails · Lake Oswego, OR</span>
+    <span>Concept mockup by <a href="https://forsythwebdesign.com">Forsyth Web Design</a>. Not the official La Vie Nails website.</span>
+  </div>
+</footer>
+<script>
+  document.getElementById('appt').addEventListener('submit', function(e){
+    e.preventDefault();
+    document.getElementById('msg').style.display = 'block';
+  });
+<\/script>
+</body>
+</html>
